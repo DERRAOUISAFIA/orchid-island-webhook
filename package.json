@@ -1,0 +1,23 @@
+{
+  "name": "orchid-webhook",
+  "version": "1.0.0",
+  "description": "Webhook for Orchid Island Real Estate Marrakech",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "webhook",
+    "dialogflow",
+    "real-estate",
+    "marrakech"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,225 @@
+{
+    "properties": [
+        {
+            "id": 1,
+            "title": "Villa Moderne Orchid Prestige",
+            "type": "villa",
+            "price": 3500000,
+            "currency": "MAD",
+            "size": 450,
+            "bedrooms": 5,
+            "bathrooms": 4,
+            "location": "Orchid Island, Marrakech",
+            "district": "Palmeraie",
+            "features": [
+                "piscine",
+                "jardin",
+                "garage",
+                "terrasse",
+                "climatisation"
+            ],
+            "description": "Magnifique villa moderne avec vue panoramique sur l'Atlas",
+            "status": "available",
+            "year_built": 2022,
+            "parking": 2,
+            "furnished": true,
+            "images": [
+                "villa1_1.jpg",
+                "villa1_2.jpg",
+                "villa1_3.jpg"
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Appartement Standing Orchid Residence",
+            "type": "appartement",
+            "price": 1800000,
+            "currency": "MAD",
+            "size": 180,
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "location": "Orchid Island, Marrakech",
+            "district": "Gueliz",
+            "features": [
+                "balcon",
+                "ascenseur",
+                "sécurité 24h",
+                "climatisation"
+            ],
+            "description": "Appartement haut standing dans résidence sécurisée",
+            "status": "available",
+            "year_built": 2023,
+            "parking": 1,
+            "furnished": false,
+            "images": [
+                "apt2_1.jpg",
+                "apt2_2.jpg"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Riad Traditionnel Orchid Heritage",
+            "type": "riad",
+            "price": 2800000,
+            "currency": "MAD",
+            "size": 350,
+            "bedrooms": 4,
+            "bathrooms": 3,
+            "location": "Orchid Island, Marrakech",
+            "district": "Médina",
+            "features": [
+                "patio",
+                "fontaine",
+                "toit-terrasse",
+                "hammam"
+            ],
+            "description": "Riad authentique rénové avec architecture traditionnelle",
+            "status": "available",
+            "year_built": 1890,
+            "parking": 0,
+            "furnished": true,
+            "images": [
+                "riad3_1.jpg",
+                "riad3_2.jpg",
+                "riad3_3.jpg",
+                "riad3_4.jpg"
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Penthouse Orchid Sky",
+            "type": "penthouse",
+            "price": 4200000,
+            "currency": "MAD",
+            "size": 280,
+            "bedrooms": 4,
+            "bathrooms": 3,
+            "location": "Orchid Island, Marrakech",
+            "district": "Hivernage",
+            "features": [
+                "terrasse panoramique",
+                "jacuzzi",
+                "ascenseur privé",
+                "domotique"
+            ],
+            "description": "Penthouse luxueux avec vue 360° sur Marrakech et l'Atlas",
+            "status": "available",
+            "year_built": 2024,
+            "parking": 2,
+            "furnished": true,
+            "images": [
+                "penthouse4_1.jpg",
+                "penthouse4_2.jpg"
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Villa Familiale Orchid Garden",
+            "type": "villa",
+            "price": 2200000,
+            "currency": "MAD",
+            "size": 320,
+            "bedrooms": 4,
+            "bathrooms": 3,
+            "location": "Orchid Island, Marrakech",
+            "district": "Palmeraie",
+            "features": [
+                "piscine",
+                "grand jardin",
+                "barbecue",
+                "garage double"
+            ],
+            "description": "Villa familiale avec grand espace extérieur",
+            "status": "sold",
+            "year_built": 2021,
+            "parking": 2,
+            "furnished": false,
+            "images": [
+                "villa5_1.jpg",
+                "villa5_2.jpg",
+                "villa5_3.jpg"
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Studio Orchid Student",
+            "type": "studio",
+            "price": 650000,
+            "currency": "MAD",
+            "size": 45,
+            "bedrooms": 1,
+            "bathrooms": 1,
+            "location": "Orchid Island, Marrakech",
+            "district": "Gueliz",
+            "features": [
+                "kitchenette",
+                "balcon",
+                "internet haut débit"
+            ],
+            "description": "Studio moderne parfait pour étudiants ou jeunes professionnels",
+            "status": "available",
+            "year_built": 2023,
+            "parking": 0,
+            "furnished": true,
+            "images": [
+                "studio6_1.jpg"
+            ]
+        }
+    ],
+    "services": [
+        {
+            "id": 1,
+            "name": "Visite virtuelle",
+            "description": "Visitez nos propriétés en ligne avec notre tour virtuel 3D",
+            "available": true
+        },
+        {
+            "id": 2,
+            "name": "Financement",
+            "description": "Nous vous accompagnons dans vos démarches de crédit immobilier",
+            "available": true
+        },
+        {
+            "id": 3,
+            "name": "Gestion locative",
+            "description": "Service complet de gestion de vos biens locatifs",
+            "available": true
+        },
+        {
+            "id": 4,
+            "name": "Estimation gratuite",
+            "description": "Estimation professionnelle de la valeur de votre bien",
+            "available": true
+        }
+    ],
+    "contact": {
+        "company": "Orchid Island Real Estate",
+        "phone": "+212 524 XX XX XX",
+        "email": "contact@orchidisland-marrakech.ma",
+        "address": "Avenue Mohammed VI, Marrakech",
+        "website": "www.orchidisland-marrakech.ma",
+        "hours": "Lundi - Samedi: 9h00 - 18h00"
+    },
+    "districts": [
+        {
+            "name": "Palmeraie",
+            "description": "Quartier résidentiel calme avec palmiers et villas luxueuses",
+            "avg_price_per_sqm": 8500
+        },
+        {
+            "name": "Gueliz",
+            "description": "Centre-ville moderne avec commerces et restaurants",
+            "avg_price_per_sqm": 12000
+        },
+        {
+            "name": "Médina",
+            "description": "Quartier historique avec riads traditionnels",
+            "avg_price_per_sqm": 9000
+        },
+        {
+            "name": "Hivernage",
+            "description": "Quartier huppé avec hôtels de luxe et résidences standing",
+            "avg_price_per_sqm": 15000
+        }
+    ]
+}
