@@ -166,6 +166,68 @@
             ]
         }
     ],
+    "company_info": {
+        "name": "Orchid Island Real Estate",
+        "founded": 2018,
+        "mission": "Offrir des solutions immobilières premium à Marrakech avec un service client exceptionnel",
+        "vision": "Devenir la référence de l'immobilier de luxe au Maroc",
+        "values": [
+            "Excellence",
+            "Transparence",
+            "Innovation",
+            "Service client"
+        ],
+        "team_size": 25,
+        "properties_sold": "500+",
+        "years_experience": 6,
+        "specializations": [
+            "Villas de luxe",
+            "Riads authentiques",
+            "Appartements standing",
+            "Investissement locatif"
+        ],
+        "awards": [
+            "Meilleure agence Marrakech 2023",
+            "Prix de l'Innovation 2022"
+        ],
+        "why_choose_us": [
+            "Expertise locale approfondie de Marrakech",
+            "Portefeuille exclusif de propriétés premium",
+            "Accompagnement personnalisé de A à Z",
+            "Réseau international de clients",
+            "Service après-vente garanti"
+        ]
+    },
+    "locations": {
+        "primary_office": {
+            "address": "Avenue Mohammed VI, Marrakech",
+            "district": "Gueliz",
+            "phone": "+212 524 XX XX XX",
+            "email": "contact@orchidisland-marrakech.ma"
+        },
+        "coverage_areas": [
+            {
+                "area": "Palmeraie",
+                "description": "Zone résidentielle premium avec villas luxueuses",
+                "specialty": "Villas avec jardins et piscines"
+            },
+            {
+                "area": "Gueliz",
+                "description": "Centre-ville moderne, quartier d'affaires",
+                "specialty": "Appartements et bureaux"
+            },
+            {
+                "area": "Médina",
+                "description": "Cœur historique de Marrakech",
+                "specialty": "Riads traditionnels"
+            },
+            {
+                "area": "Hivernage",
+                "description": "Quartier touristique haut de gamme",
+                "specialty": "Penthouses et résidences de luxe"
+            }
+        ]
+    },
     "services": [
         {
             "id": 1,
@@ -196,30 +258,9 @@
         "company": "Orchid Island Real Estate",
         "phone": "+212 524 XX XX XX",
         "email": "contact@orchidisland-marrakech.ma",
-        "address": "Avenue Mohammed VI, Marrakech",
         "website": "www.orchidisland-marrakech.ma",
-        "hours": "Lundi - Samedi: 9h00 - 18h00"
-    },
-    "districts": [
-        {
-            "name": "Palmeraie",
-            "description": "Quartier résidentiel calme avec palmiers et villas luxueuses",
-            "avg_price_per_sqm": 8500
-        },
-        {
-            "name": "Gueliz",
-            "description": "Centre-ville moderne avec commerces et restaurants",
-            "avg_price_per_sqm": 12000
-        },
-        {
-            "name": "Médina",
-            "description": "Quartier historique avec riads traditionnels",
-            "avg_price_per_sqm": 9000
-        },
-        {
-            "name": "Hivernage",
-            "description": "Quartier huppé avec hôtels de luxe et résidences standing",
-            "avg_price_per_sqm": 15000
-        }
-    ]
+        "address": "Avenue Mohammed VI, Marrakech",
+        "hours": "Lundi - Samedi: 9h00 - 18h00",
+        "emergency": "+212 6XX XX XX XX"
+    }
 }
